@@ -1,0 +1,12 @@
+DEF socket: un modo di parlare ad altri programmi usando descrittori di file
+Unix standard
+
+DEF descrittore di file: intero associato ad un file aperto (e tutto in Unix è un file!)
+
+DEF stream socket: se vengono inviati due elementi tramite un socket nell'ordine 1,2 arriveranno nell'ordine 1,2 , senza errori. Usano il TCP. (SOCK_STREAM)
+
+DEF datagram socket: non affidabili, non usano il TCP. (SOCK_DGRAM)
+
+
+
+
